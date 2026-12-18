@@ -38,9 +38,9 @@ For development, configure your Meta Model API key as `MetaModelApiKey` in [Asse
 
 ## How to run the project in Unity
 
-1. Make sure you're using Unity 6000.0.51f1 or newer
+1. Make sure you're using Unity 6000.3.13f1 or newer
 2. Load the [Assets/SpatialLingo/Scenes/MainScene.unity](Assets/SpatialLingo/Scenes/MainScene.unity) scene
-3. Open the Meta XR Simulator
+3. Start the [Meta XR Simulator](https://developers.meta.com/horizon/documentation/unity/xrsim-intro/) (a standalone app) and activate it for the project
 4. Start Play Mode
 
 # Showcase Features
@@ -71,9 +71,20 @@ A user's response is sent to the Meta Model API to determine if the user has res
 
 This project makes use of the following plugins and software:
 
-- [Unity](https://unity.com/download) 6000.0.51f1 or newer
+- [Unity](https://unity.com/download) 6000.3.13f1 or newer
+- [Meta XR SDK](https://assetstore.unity.com/packages/sdk/meta-xr-sdk-9022845) (Unity Package Manager):
+   - Core SDK 210.0.0
+   - Platform SDK 210.0.0
+   - Interaction SDK 210.0.0
+   - Interaction SDK OVR Integration 210.0.0
+   - Audio SDK 209.0.0
+   - Haptics SDK 210.0.0
+   - MR Utility Kit 210.0.0
+   - Voice SDK 85.0.1
 - [YOLO](https://github.com/MultimediaTechLab/YOLO) (with [COCO dataset](https://cocodataset.org/#home))
 - See [MetaSdk.md](Documentation/MetaSdk.md) for all Meta libraries used
+
+The Meta XR SDK packages listed above are released under the [Oculus SDK License Agreement](https://developer.oculus.com/licenses/oculussdk/).
 
 # Project Documentation
 

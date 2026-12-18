@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4510294d23d964fe59443526f1ca7c4b, type: 3}
   m_Name: Introduction_Getting Started
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: Meta.Tutorial.Framework.Editor::Meta.Tutorial.Framework.Hub.Pages.Markdown.MetaHubMarkdownPage
   m_displayName: Getting Started
   m_hierarchyName: Introduction/Getting Started
   m_context: {fileID: 11400000, guid: 0739b888df1297f4b90159c5f5b7016e, type: 2}
@@ -70,15 +70,17 @@ MonoBehaviour:
     Unity
 
 
-    1. Make sure you''re using Unity 6000.0.51f1 or newer
+    1. Make sure you''re using Unity 6000.3.13f1 or newer
 
     2. Load
     the <a href="./Assets/SpatialLingo/Scenes/MainScene.unity">Assets/SpatialLingo/Scenes/MainScene.unity</a>
     scene
 
-    3. Open the Meta XR Simulator
+    3. Start the <a href="https://developers.meta.com/horizon/documentation/unity/xrsim-intro/">Meta
+    XR Simulator</a> (a standalone app) and activate it for the project
 
-    4. Start Play Mode
+    4. Start
+    Play Mode
 
 
 '
