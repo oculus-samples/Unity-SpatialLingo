@@ -491,7 +491,7 @@ namespace SpatialLingo.Characters
                 var room = mruk.GetCurrentRoom();
                 if (room != null)
                 {
-                    var floor = room.FloorAnchor;
+                    var floor = room.FloorAnchors.Count > 0 ? room.FloorAnchors[0] : null;
                     if (floor == null)
                     {
                         floor = room.FindLargestSurface(MRUKAnchor.SceneLabels.FLOOR);

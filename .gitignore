@@ -100,3 +100,7 @@ Assets/SpatialLingo/Resources/ScriptableSettings/SpatialLingoSettings.asset.meta
 
 # Local Unity Pipeline editor/session settings
 /ProjectSettings/Packages/com.unity.pipeline/
+
+# Meta XR SDK AI agent bridge settings (written with the local IP and an access token)
+/Assets/Resources/DevAgentSettings.asset
+/Assets/Resources/DevAgentSettings.asset.meta

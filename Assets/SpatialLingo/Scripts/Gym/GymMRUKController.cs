@@ -87,8 +87,8 @@ namespace SpatialLingo.Gym
             var room = MRUK.Instance.GetCurrentRoom();
 
             var walls = room.WallAnchors;
-            var floor = room.FloorAnchor;
-            var ceiling = room.CeilingAnchor;
+            var floor = room.FloorAnchors.Count > 0 ? room.FloorAnchors[0] : null;
+            var ceiling = room.CeilingAnchors.Count > 0 ? room.CeilingAnchors[0] : null;
             var anchors = room.Anchors;
             var seats = room.SeatPoses;
 

@@ -24,7 +24,10 @@ public class PassthroughHighlighter : MonoBehaviour
         }
 
         // Get the room mesh event handler.
+        // The scene mesh Building Block is deprecated in Meta XR Core SDK 2xx (MRUK's Effect Mesh replaces it) but still works.
+#pragma warning disable CS0618
         var roomMeshEventHandler = FindFirstObjectByType<RoomMeshEvent>();
+#pragma warning restore CS0618
         if (roomMeshEventHandler == null)
         {
             Debug.LogError("RoomMeshEvent handler not found!");
