@@ -97,3 +97,6 @@ Assets/Unity.VisualScripting.Generated.*
 keystore-passwords.txt
 Assets/SpatialLingo/Resources/ScriptableSettings/SpatialLingoSettings.asset
 Assets/SpatialLingo/Resources/ScriptableSettings/SpatialLingoSettings.asset.meta
+
+# Local Unity Pipeline editor/session settings
+/ProjectSettings/Packages/com.unity.pipeline/

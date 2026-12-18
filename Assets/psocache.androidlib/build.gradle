@@ -23,7 +23,9 @@ android {
         }
     }
 
-    buildToolsVersion "32.0.0"
+    // Use the build tools of the Unity Editor building the project (unity.buildToolsVersion in its gradle.properties):
+    // a fixed version must be installed in the Editor's read-only Android SDK (Unity 6000.3 ships only 36.0.0).
+    buildToolsVersion = project.findProperty("unity.buildToolsVersion") ?: "36.0.0"
     compileSdkVersion 32
     defaultConfig {
         targetSdk 33

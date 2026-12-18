@@ -209,6 +209,18 @@ Preset:
     value: 1
     objectReference: {fileID: 0}
   - target: {fileID: 0}
+    propertyPath: generateMeshLods
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: meshLodGenerationFlags
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: maximumMeshLod
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
     propertyPath: meshOptimizationFlags
     value: -1
     objectReference: {fileID: 0}
